@@ -1,19 +1,22 @@
 ### Samuel Pasquale
 
-I study systematic trading strategies and build the software that keeps the research honest.
+I research systematic futures trading strategies and develop the software used to test them. My work includes backtesting, overfitting analysis, prop firm account simulation, and risk controls for automated trading in NinjaTrader 8.
 
 **Writing**
 
-- [The best of 32 backtests on noise](https://samuelpasquale.github.io/notes/best-of-n/): try 32 variants on data with no edge, keep the best, and see what the statistics say once the 32 tries are counted.
-- [Where was the high?](https://samuelpasquale.github.io/notes/bar-extremes/): how to draw a bar's high and low so that a synthetic tape does not hand stop orders a fake edge.
+- [The best of 32 backtests on noise](https://samuelpasquale.github.io/notes/best-of-n/): An evaluation of the best result from 32 variations of a strategy tested on random data, before and after correcting for the number of variations.
+- [Where was the high?](https://samuelpasquale.github.io/notes/bar-extremes/): An error in how synthetic price bars are generated that creates a false edge in backtests, and the formula that corrects it.
 
 **Software**
 
-- [futures-research-workbench](https://github.com/SamuelPasquale/futures-research-workbench): backtests with explicit fills and costs, a ledger that counts every trial, overfitting statistics, and a prop account simulator. Python, 86 tests. [Demo on synthetic data](https://samuelpasquale.github.io/demo/).
-- [nt8-prop-tools](https://github.com/SamuelPasquale/nt8-prop-tools): an account-level risk guard, an execution logger with a drift report, and a watchdog for positions without stops, for NinjaTrader 8.
+- [futures-research-workbench](https://github.com/SamuelPasquale/futures-research-workbench): Python tool for backtesting futures strategies, including commission and slippage modeling, a log of every variation tested, overfitting statistics, and a prop firm account simulator. [Demo on synthetic data](https://samuelpasquale.github.io/demo/).
+- [nt8-prop-tools](https://github.com/SamuelPasquale/nt8-prop-tools): Three tools for automated NinjaTrader 8 strategies: an account-level risk guard, an execution logger with a report comparing live trades to the backtest, and a watchdog for positions without a stop.
 
-**How I work**
+**Testing process**
 
-Costs first. Every trial counts. The holdout stays sealed. Each tool has to report nothing on data that contains nothing.
+- **Costs:** Commissions and slippage are included in all results used to evaluate a strategy.
+- **Trial count:** Every variation is logged, and the total is used to adjust the final statistics for overfitting.
+- **Holdout data:** The most recent data is set aside and used once, after the strategy is finalized.
+- **Validation:** The software is tested on random data with no edge, in order to confirm that it does not report one.
 
-More at [samuelpasquale.github.io](https://samuelpasquale.github.io/).
+Additional work is available at [samuelpasquale.github.io](https://samuelpasquale.github.io/).
