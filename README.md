@@ -9,14 +9,14 @@ I build software and automated strategies for futures trading. My work covers th
 
 **Research notes**
 
-- [The best of 32 backtests on noise](https://samuelpasquale.github.io/notes/best-of-n/): An evaluation of the best result from 32 variations of a strategy tested on random data, before and after correcting for the number of variations.
-- [Where was the high?](https://samuelpasquale.github.io/notes/bar-extremes/): A formula for generating the high and low of synthetic price bars, which removes a false edge from backtests on simulated data.
+- [The best of 32 backtests on noise](https://samuelpasquale.github.io/notes/best-of-n/): I test 32 variations of a strategy on random data and show how much of the best result remains after correcting for the number of variations.
+- [Where was the high?](https://samuelpasquale.github.io/notes/bar-extremes/): I derive a formula for the high and low of synthetic price bars, which removes a false edge from backtests on simulated data.
 
 **Testing process**
 
 - **Costs:** Commissions and slippage are included in all results used to evaluate a strategy.
 - **Trial count:** Every variation is logged, and the total is used to adjust the final statistics for overfitting.
 - **Holdout data:** The most recent data is set aside and used once, after the strategy is finalized.
-- **Validation:** The software is tested on random data with no edge, in order to confirm that it does not report one.
+- **Validation:** The software is tested on random data with no edge, to confirm that it does not report one.
 
 Additional work is available at [samuelpasquale.github.io](https://samuelpasquale.github.io/).
