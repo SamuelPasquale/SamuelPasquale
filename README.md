@@ -10,7 +10,7 @@ I build software and automated strategies for futures trading. My work covers th
 **Research notes**
 
 - [The best of 32 backtests on noise](https://samuelpasquale.github.io/notes/best-of-n/): I test 32 variations of a strategy on random data and show how much of the best result remains after correcting for the number of variations.
-- [Where was the high?](https://samuelpasquale.github.io/notes/bar-extremes/): I derive a formula for the high and low of synthetic price bars, which removes a false edge from backtests on simulated data.
+- [Where was the high?](https://samuelpasquale.github.io/notes/bar-extremes/): I show how synthetic price bars can create a false edge in a backtest, and the formula for the high and low that corrects it.
 
 **Testing process**
 
