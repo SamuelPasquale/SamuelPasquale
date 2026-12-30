@@ -2,15 +2,21 @@
 
 I build software and automated strategies for futures trading. My work covers the full process, including research, backtesting, statistical validation, portfolio construction, prop account simulation, and execution / risk controls in NinjaTrader 8.
 
-**Software**
+**[Futures research workbench](https://github.com/SamuelPasquale/futures-research-workbench)**
 
-- [futures-research-workbench](https://github.com/SamuelPasquale/futures-research-workbench): Open source application for backtesting and validating futures strategies, building portfolios, simulating prop firm accounts and generating tear sheets. It runs in the browser on your own computer. [Demo on synthetic data](https://samuelpasquale.github.io/demo/).
-- [nt8-prop-tools](https://github.com/SamuelPasquale/nt8-prop-tools): Three tools for automated NinjaTrader 8 strategies: an account-level risk guard, an execution logger with a report comparing live trades to the backtest, and a watchdog for positions without a stop.
+Open source application for backtesting and validating futures trading strategies, individually or combined into a portfolio. It runs in the browser on your own computer, and there is an [online demo](https://samuelpasquale.github.io/demo/) with sample results.
 
-**Research notes**
+[![The portfolio page of the workbench, with sample results](https://raw.githubusercontent.com/SamuelPasquale/futures-research-workbench/main/docs/ui_portfolio.png)](https://samuelpasquale.github.io/demo/)
 
-- [The best of 32 backtests on noise](https://samuelpasquale.github.io/notes/best-of-n/): I test 32 variations of a strategy on random data and show how much of the best result remains after correcting for the number of variations.
-- [Where was the high?](https://samuelpasquale.github.io/notes/bar-extremes/): I show how synthetic price bars can create a false edge in a backtest, and the formula for the high and low that corrects it.
+- **Backtest a strategy:** Load your own price data and strategy file, set the parameters and costs, and review the trades, equity curve and drawdown.
+- **Validate the result:** Test for lookahead, keep a holdout period separate, and correct the statistics for the number of variations tested.
+- **Build a portfolio:** Set the size of each strategy and compare the Sharpe ratio, drawdown, correlations and contribution of each one.
+- **Simulate prop accounts:** Run a strategy or portfolio through the evaluation and funded stages, using rules that you enter.
+- **Generate tear sheets:** Create a report for any strategy or portfolio as a single HTML file.
+
+**[NinjaTrader safety tools](https://github.com/SamuelPasquale/nt8-prop-tools)**
+
+Three tools for running automated NinjaTrader 8 strategies on a prop firm account: an account-level risk guard, an execution logger with a report comparing live trades to the backtest, and a watchdog for positions without a stop.
 
 **Testing process**
 
