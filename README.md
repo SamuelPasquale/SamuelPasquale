@@ -1,28 +1,32 @@
 ### Samuel Pasquale
 
-I build software and automated strategies for futures trading. My work covers the full process, including research, backtesting, statistical validation, portfolio construction, prop account simulation, and execution / risk controls in NinjaTrader 8.
+I build software and automated strategies for futures trading. My projects include an application for testing strategies, a simulator for prop firm accounts, and safety tools for the NinjaTrader platform.
 
-**[Futures research workbench](https://github.com/SamuelPasquale/futures-research-workbench)**
+**[Futures Research Workbench](https://github.com/SamuelPasquale/futures-research-workbench)**
 
-Open source application for backtesting and validating futures trading strategies, individually or combined into a portfolio. It runs in the browser on your own computer, and there is an [online demo](https://samuelpasquale.github.io/demo/) with sample results.
+The Futures Research Workbench is an open source application that tests futures trading strategies on historical market data. I designed it to run on a personal computer, where all data and strategies remain private. An [online demo](https://samuelpasquale.github.io/demo/) is available with simulated sample data.
 
 [![The portfolio page of the workbench, with sample results](https://raw.githubusercontent.com/SamuelPasquale/futures-research-workbench/main/docs/ui_portfolio.png)](https://samuelpasquale.github.io/demo/)
 
-- **Backtest a strategy:** Load your own price data and strategy file, set the parameters and costs, and review the trades, equity curve and drawdown.
-- **Validate the result:** Test for lookahead, keep a holdout period separate, and correct the statistics for the number of variations tested.
-- **Build a portfolio:** Set the size of each strategy and compare the Sharpe ratio, drawdown, correlations and contribution of each one.
-- **Simulate prop accounts:** Run a strategy or portfolio through the evaluation and funded stages, using rules that you enter.
-- **Generate tear sheets:** Create a report for any strategy or portfolio as a single HTML file.
+- **Strategy testing:** The application follows the rules of a strategy through years of historical prices, deducts trading costs, and records every trade.
+- **Reliability checks:** It adjusts the statistics for the number of versions tested, because some will do well by chance. It also checks for errors that would allow a strategy to use future prices.
+- **Portfolio construction:** Several strategies can be combined to show the total profit, the largest decline, and how closely they move together.
+- **Prop firm account simulation:** It estimates the chance of passing an evaluation, the chance of receiving a payout, and the amount remaining after fees.
+- **Performance reports:** Any backtest or portfolio can be saved as a report with results for each month and year.
 
-**[NinjaTrader safety tools](https://github.com/SamuelPasquale/nt8-prop-tools)**
+**[NinjaTrader Safety Tools](https://github.com/SamuelPasquale/nt8-prop-tools)**
 
-Three tools for running automated NinjaTrader 8 strategies on a prop firm account: an account-level risk guard, an execution logger with a report comparing live trades to the backtest, and a watchdog for positions without a stop.
+NinjaTrader is a trading platform that can run automated strategies. I developed three open source tools for using it with a prop firm account:
 
-**Testing process**
+- **Risk guard:** Applies one set of account limits to every strategy that uses it, including a daily loss limit.
+- **Execution logger:** Records live trades and compares them with the backtest.
+- **Position watchdog:** Sends an alert when a position is left without a stop order.
 
-- **Costs:** Commissions and slippage are included in all results used to evaluate a strategy.
-- **Trial count:** Every variation is logged, and the total is used to adjust the final statistics for overfitting.
-- **Holdout data:** The most recent data is set aside and used once, after the strategy is finalized.
-- **Validation:** The software is tested on random data with no edge, to confirm that it does not report one.
+**How I test a strategy**
 
-Additional work is available at [samuelpasquale.github.io](https://samuelpasquale.github.io/).
+- **Costs:** Commissions and slippage, which is the difference between the expected and actual price, are included in all results.
+- **Versions tested:** Every version is recorded, and the total is used to adjust the final statistics.
+- **Final test:** The most recent data is set aside and used once, after the strategy is complete.
+- **Software checks:** The software is tested on random data to confirm that it does not report a profit where none exists.
+
+More information is available at [samuelpasquale.github.io](https://samuelpasquale.github.io/).
