@@ -1,4 +1,4 @@
-### Samuel Pasquale
+### Sam Pasquale
 
 I build software and automated strategies for futures trading. My projects include an application for backtesting and validating strategies, a simulator for prop firm accounts, and risk management tools for the NinjaTrader platform.
 
