@@ -4,9 +4,9 @@ I build software and automated strategies for futures trading. My projects inclu
 
 **[Futures Research Workbench](https://github.com/SamuelPasquale/futures-research-workbench)**
 
-The Futures Research Workbench is an open source application for backtesting and validating futures trading strategies. I designed it to run on a personal computer, where all data and strategies remain private. An [online demo](https://samuelpasquale.github.io/demo/) is available with simulated sample data.
+The Futures Research Workbench is an open source application for backtesting and validating futures trading strategies. I designed it to run on a personal computer, where all data and strategies remain private. An [online demo](https://sampasquale.com/demo/) is available with simulated sample data.
 
-[![The portfolio page of the workbench, with sample results](https://raw.githubusercontent.com/SamuelPasquale/futures-research-workbench/main/docs/ui_portfolio.png)](https://samuelpasquale.github.io/demo/)
+[![The portfolio page of the workbench, with sample results](https://raw.githubusercontent.com/SamuelPasquale/futures-research-workbench/main/docs/ui_portfolio.png)](https://sampasquale.com/demo/)
 
 - **Strategy testing:** A strategy can be assembled from menus, written in Python or uploaded as a file. The application runs it on years of historical data, deducts commissions and slippage, and records every trade.
 - **Statistical validation:** The performance statistics are adjusted for the number of variations tested. The application also tests for lookahead bias, which occurs when a strategy uses information that would not have been available at the time.
@@ -31,4 +31,4 @@ NinjaTrader is a trading platform that supports automated strategies. I develope
 - **Out-of-sample data:** The most recent data is set aside and used once, after the strategy is complete.
 - **Software checks:** The software is tested on random data to confirm that it does not report a profit where none exists.
 
-More information is available at [samuelpasquale.github.io](https://samuelpasquale.github.io/).
+More information is available at [sampasquale.com](https://sampasquale.com/).
